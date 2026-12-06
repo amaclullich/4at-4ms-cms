@@ -1,0 +1,17 @@
+cff-version: 1.2.0
+type: dataset
+title: "4AT for the IHI 4Ms and the CMS Age Friendly Hospital Measure: evidence and sources"
+message: "This record describes the evidence collection. For clinical findings or reporting requirements, cite the original study or program document linked to the claim."
+authors:
+  - name: "amaclullich"
+    website: "https://github.com/amaclullich"
+url: "https://amaclullich.github.io/4at-4ms-cms/"
+repository-code: "https://github.com/amaclullich/4at-4ms-cms"
+date-released: "2026-12-06"
+keywords:
+  - 4AT
+  - delirium
+  - Age-Friendly Health Systems
+  - 4Ms
+  - CMS Age Friendly Hospital Measure
+  - mentation

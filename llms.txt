@@ -1,0 +1,29 @@
+# 4AT for the IHI 4Ms and the CMS Age Friendly Hospital Measure
+
+> The 4AT is a brief bedside assessment for delirium that also tests orientation and attention. In the IHI 4Ms, it is an option for delirium screening under Mentation. In the CMS Age Friendly Hospital Measure, it can support the mentation part of Domain 3A. Using the 4AT alone does not meet the measure or establish a diagnosis of dementia.
+
+Sources checked: 6 December 2026.
+
+## Read the guide
+
+- [Canonical HTML](https://amaclullich.github.io/4at-4ms-cms/): complete guide, accessible without JavaScript.
+- [Full Markdown](https://amaclullich.github.io/4at-4ms-cms/README.md): the same guidance with citations.
+- [Evidence JSON](https://amaclullich.github.io/4at-4ms-cms/data/evidence.json): claims, qualifications, numeric results and source identifiers.
+
+## Topics
+
+- [The 4AT and IHI’s 4Ms](https://amaclullich.github.io/4at-4ms-cms/#ihi-4ms)
+- [CMS Domain 3: Frailty Screening and Intervention](https://amaclullich.github.io/4at-4ms-cms/#cms-domain-3)
+- [Using the 4AT at the bedside](https://amaclullich.github.io/4at-4ms-cms/#bedside)
+- [Delirium detection and cognitive impairment](https://amaclullich.github.io/4at-4ms-cms/#evidence)
+- [How US hospital teams use the 4AT](https://amaclullich.github.io/4at-4ms-cms/#us-practice)
+- [Putting the result into practice](https://amaclullich.github.io/4at-4ms-cms/#implementation)
+
+## Official documents
+
+- [CMS attestation guide, pp. 1, 4–6](https://qualitynet.cms.gov/files/68655e95ca63cd1df102d7c3?filename=AG_AgeFriendly.pdf)
+- [CMS QualityNet measure specifications](https://qualitynet.cms.gov/inpatient/iqr/measures)
+- [IHI hospital 4Ms overview](https://241684.fs1.hubspotusercontent-na1.net/hubfs/241684/Age-Friendly/Resources/4Ms%20Overview/AgeFriendly_4MsOverviewHospital.pdf)
+- [IHI screening tools, p. 8](https://241684.fs1.hubspotusercontent-na1.net/hubfs/241684/Age-Friendly/Resources/Recognition%20Resources/AFHS_ScreeningAssessmentTools_Apr2026.pdf#page=8)
+- [IHI recognition and current forms](https://www.ihi.org/partner/initiatives/age-friendly-health-systems/recognition)
+- [4AT scoring guide](https://www.the4at.com/userguide)

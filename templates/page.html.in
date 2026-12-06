@@ -1,0 +1,86 @@
+<!doctype html>
+<html lang="en-US">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>$title</title>
+  <meta name="description" content="$description">
+  <meta name="robots" content="index,follow">
+  <meta name="theme-color" content="#103e3a">
+  <link rel="canonical" href="$canonical">
+  <link rel="alternate" type="text/markdown" href="README.md" title="Full guide in Markdown">
+  <link rel="alternate" type="application/json" href="data/evidence.json" title="Claims, qualifications and sources">
+  <link rel="sitemap" type="application/xml" href="sitemap.xml">
+  <meta property="og:type" content="article">
+  <meta property="og:locale" content="en_US">
+  <meta property="og:title" content="$title">
+  <meta property="og:description" content="$description">
+  <meta property="og:url" content="$canonical">
+  <link rel="icon" href="data:,">
+  <link rel="stylesheet" href="assets/site.css">
+  <script type="application/ld+json">$schema</script>
+</head>
+<body id="top">
+  <a class="skip" href="#guide">Skip to the guide</a>
+  <header class="mast">
+    <div class="wrap">
+      <a class="brand" href="#top"><span class="wordmark">4AT</span><span class="brand-title">Hospital practice</span></a>
+      <nav class="topnav" aria-label="Resource links">
+        <a class="formats-link" href="#formats">Other formats</a>
+        <a href="$repo">GitHub repository <span aria-hidden="true">↗</span></a>
+      </nav>
+    </div>
+  </header>
+  <main id="guide">
+    <div class="hero">
+      <div class="wrap hero-grid">
+        <div>
+          <p class="context">Guide for US hospital teams</p>
+          <h1>$heading</h1>
+          <p class="lead">$summary</p>
+          <div class="hero-links">
+            <a class="button" href="$form">Get the 4AT form <span aria-hidden="true">↗</span></a>
+            <a href="#evidence">Read the evidence</a>
+          </div>
+        </div>
+        <nav class="jumpbox" aria-label="Where the 4AT fits">
+          <a href="#ihi-4ms"><span><small>IHI 4Ms</small><strong>Mentation</strong></span><span class="arrow" aria-hidden="true">↓</span></a>
+          <a href="#cms-domain-3"><span><small>CMS Age Friendly Hospital Measure</small><strong>Domain 3A: screening</strong></span><span class="arrow" aria-hidden="true">↓</span></a>
+        </nav>
+      </div>
+    </div>
+    <div class="wrap reading">
+      <aside class="contents">
+        <nav aria-labelledby="contents-title">
+          <h2 id="contents-title">In this guide</h2>
+          <ul>$navigation</ul>
+        </nav>
+        <p class="date">Sources checked <time datetime="$date_iso">$date_text</time></p>
+      </aside>
+      <article aria-label="4AT evidence and clinical practice">
+        $sections
+      </article>
+    </div>
+  </main>
+  <footer>
+    <div class="formats" id="formats">
+      <div class="wrap formats-grid">
+        <div>
+          <h2>About the guide</h2>
+          <p>A resource from the 4AT developer’s GitHub account. CMS publishes the federal reporting requirements; IHI manages Age-Friendly Health Systems recognition.</p>
+          <p>The 4AT was developed by Alasdair MacLullich with Tracy Ryan and Helen Cash. <a href="$reuse">Instrument attribution and license (CC BY 4.0)</a>.</p>
+        </div>
+        <div>
+          <h2>Other formats</h2>
+          <p>Read the full guide as Markdown, or use the JSON file for individual claims, their limits and their sources.</p>
+          <div class="resource-links"><a href="README.md">Markdown</a><a href="data/evidence.json">Evidence JSON</a><a href="llms.txt">Text index</a></div>
+        </div>
+      </div>
+    </div>
+    <div class="wrap footline">
+      <a href="$comparison">Related resource: 4AT versus CAM</a>
+      <a href="#top">Back to top <span aria-hidden="true">↑</span></a>
+    </div>
+  </footer>
+</body>
+</html>

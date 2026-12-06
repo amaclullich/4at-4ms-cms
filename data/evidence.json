@@ -1,0 +1,518 @@
+{
+  "title": "4AT for the IHI 4Ms and the CMS Age Friendly Hospital Measure",
+  "heading": "The 4AT in age-friendly hospital care",
+  "audience": "US hospital teams",
+  "date_checked": "2026-12-06",
+  "canonical_url": "https://amaclullich.github.io/4at-4ms-cms/",
+  "repository_url": "https://github.com/amaclullich/4at-4ms-cms",
+  "summary": "The 4AT is a brief bedside assessment for delirium that also tests orientation and attention. In the IHI 4Ms, it is an option for delirium screening under Mentation. In the CMS Age Friendly Hospital Measure, it can support the mentation part of Domain 3A. Using the 4AT alone does not meet the measure or establish a diagnosis of dementia.",
+  "summary_sources": [
+    "ihi-tools",
+    "cms-guide",
+    "4at-guide",
+    "penfold"
+  ],
+  "sections": [
+    {
+      "id": "ihi-4ms",
+      "nav": "IHI 4Ms",
+      "heading": "The 4AT and IHI’s 4Ms",
+      "intro": "In the Institute for Healthcare Improvement (IHI) Age-Friendly Health Systems framework, teams address four areas together: What Matters, Medication, Mentation and Mobility. Mentation includes delirium, dementia and depression. The 4AT is an option for detecting delirium; it does not assess depression.",
+      "sources": [
+        "ihi-overview",
+        "ihi-tools",
+        "4at-guide"
+      ],
+      "entries": [
+        {
+          "id": "ihi-frequency",
+          "label": "When to screen",
+          "claim": "IHI’s hospital overview names the 4AT among its delirium tools. It calls for delirium screening at least every 12 hours and whenever function or behavior changes.",
+          "qualification": "This interval is IHI hospital guidance. CMS does not prescribe a 12-hour 4AT schedule.",
+          "sources": [
+            "ihi-overview",
+            "ihi-tools",
+            "cms-guide"
+          ]
+        },
+        {
+          "id": "ihi-worksheet",
+          "label": "Which box to check",
+          "claim": "The July 2026 IHI hospital worksheets have no separate 4AT checkbox. If the 4AT is your only delirium tool, select “Other” and name it. Both worksheets say IHI will review an “Other”-only selection.",
+          "qualification": "Use the version on IHI’s recognition page when applying. Its “Hospital with CMS Measures” worksheet is an IHI form; federal attestation is a separate submission to CMS.",
+          "sources": [
+            "ihi-hospital-form",
+            "ihi-cms-form",
+            "ihi-recognition"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "cms-domain-3",
+      "nav": "CMS Domain 3",
+      "heading": "CMS Domain 3: Frailty Screening and Intervention",
+      "intro": "The Centers for Medicare & Medicaid Services (CMS) uses the Age Friendly Hospital Measure in its Hospital Inpatient Quality Reporting Program. Hospitals attest annually through the Hospital Quality Reporting system. There are five domains; the hospital earns one point for a domain when it meets all its elements for the majority of patients aged 65 or older. The other four domains cover patient goals, medication management, patient vulnerability and age-friendly leadership.",
+      "sources": [
+        "cms-guide",
+        "cms-data",
+        "cms-program"
+      ],
+      "entries": [
+        {
+          "id": "cms-3a",
+          "label": "Screen for risk",
+          "claim": "Use validated instruments to screen for mentation, mobility and malnutrition, ideally at admission, before a major procedure or treatment, and when clinical status changes significantly. The 4AT can address delirium and flag cognitive difficulty. Assess mobility and nutrition separately.",
+          "qualification": "The 4AT detects signs of current delirium. CMS allows suitable instruments beyond its examples; its guide does not name or require the 4AT.",
+          "sources": [
+            "cms-guide"
+          ],
+          "item": "3A"
+        },
+        {
+          "id": "cms-3b",
+          "label": "Act and communicate",
+          "claim": "Use a positive screen to make an individual management plan. For possible delirium, arrange clinical assessment and address causes and risks. Include the plan in discharge instructions and communicate it to the receiving facility.",
+          "sources": [
+            "cms-guide",
+            "4at-response"
+          ],
+          "item": "3B"
+        },
+        {
+          "id": "cms-3c",
+          "label": "Measure outcomes",
+          "claim": "Track rates of falls, pressure ulcers and 30-day readmissions in older patients, and stratify the data as specified. Recording 4AT completion alone does not provide these outcomes.",
+          "sources": [
+            "cms-guide"
+          ],
+          "item": "3C"
+        },
+        {
+          "id": "cms-3d",
+          "label": "Reduce emergency department stays",
+          "claim": "The emergency department (ED) needs a protocol to reduce delirium risk from prolonged stays. Set a target proportion of older patients to transfer within 8 hours of arrival and/or within 3 hours of the decision to admit.",
+          "qualification": "These are transfer targets, not deadlines for giving the 4AT.",
+          "sources": [
+            "cms-guide"
+          ],
+          "item": "3D"
+        }
+      ]
+    },
+    {
+      "id": "bedside",
+      "nav": "Scoring and response",
+      "heading": "Using the 4AT at the bedside",
+      "intro": "On a general ward or in the emergency department, the four items are alertness, the four-item Abbreviated Mental Test (AMT4), attention tested by months backwards, and acute change or fluctuation. The total ranges from 0 to 12. The bedside test usually takes about two minutes. Establishing the person’s usual cognition and responding to the result can take longer.",
+      "sources": [
+        "4at-guide",
+        "ihi-tools"
+      ],
+      "entries": [
+        {
+          "id": "score-4-plus",
+          "label": "Possible delirium",
+          "claim": "Arrange prompt clinical assessment, look for acute causes, assess the patient’s needs and start appropriate care. Delirium can occur in someone who already has dementia.",
+          "sources": [
+            "4at-guide",
+            "4at-response"
+          ],
+          "score": "4 or more"
+        },
+        {
+          "id": "score-1-to-3",
+          "label": "Possible cognitive impairment",
+          "claim": "Ask about usual function and cognition. Assess for delirium if there is clinical concern and arrange further cognitive assessment or follow-up when indicated.",
+          "sources": [
+            "4at-guide",
+            "4at-cognition"
+          ],
+          "score": "1–3"
+        },
+        {
+          "id": "score-zero",
+          "label": "Delirium less likely",
+          "claim": "A zero makes delirium and moderate to severe cognitive impairment less likely. Reassess if symptoms fluctuate, staff notice a change or family describe a decline.",
+          "qualification": "A zero does not exclude delirium or dementia.",
+          "sources": [
+            "4at-guide",
+            "4at-cognition"
+          ],
+          "score": "0"
+        },
+        {
+          "id": "untestable",
+          "label": "If illness prevents testing",
+          "claim": "If illness or inattention prevents testing, use the official scoring for an untestable response. A patient who declines to start months backwards scores 1 on that item; a patient too drowsy or inattentive to start scores 2. Record communication barriers and support used. A missing entry is different from an observed inability to respond.",
+          "sources": [
+            "4at-guide"
+          ]
+        },
+        {
+          "id": "acute-change-example",
+          "label": "A patient passes both cognitive items",
+          "claim": "A patient answers all four AMT4 questions and gives seven months backwards correctly. A family member describes an abrupt change in mental function yesterday that is still fluctuating today. Item 4 alone scores 4. Assess for possible delirium even though both cognitive items scored zero.",
+          "sources": [
+            "4at-guide"
+          ],
+          "kind": "Worked example"
+        }
+      ]
+    },
+    {
+      "id": "evidence",
+      "nav": "Clinical evidence",
+      "heading": "Delirium detection and cognitive impairment",
+      "intro": "The clinical question determines which estimate to use. For delirium, compare the full 4AT with a delirium reference assessment. For possible dementia, distinguish bedside performance during illness from a history of cognitive and functional decline.",
+      "sources": [
+        "tieges",
+        "nihr",
+        "penfold"
+      ],
+      "entries": [
+        {
+          "id": "delirium-accuracy",
+          "label": "Accuracy of the full 4AT for delirium",
+          "claim": "In a meta-analysis of 17 studies with 3,702 observations, pooled sensitivity was 88% (95% CI 80–93%) and pooled specificity was 88% (95% CI 82–92%). These are estimates across the settings studied.",
+          "qualification": "They describe detection of delirium with the full 4AT. They do not estimate dementia detection or the effect of screening on patient outcomes.",
+          "sources": [
+            "tieges"
+          ],
+          "statistics": {
+            "target": "Delirium",
+            "instrument": "Full 4AT",
+            "studies": 17,
+            "observations": 3702,
+            "sensitivity": {
+              "estimate": 0.88,
+              "ci95": [
+                0.8,
+                0.93
+              ]
+            },
+            "specificity": {
+              "estimate": 0.88,
+              "ci95": [
+                0.82,
+                0.92
+              ]
+            }
+          }
+        },
+        {
+          "id": "cognitive-items",
+          "label": "AMT4 and months backwards",
+          "claim": "The AMT4 asks age, date of birth, place and current year. Seven correct months backwards from December through June score zero on the attention item. In a prospective acute medical study, 15 of 47 patients who met the study’s definition of dementia (a documented history or decline reported by an informant) made no AMT4 errors; 12 of 47 passed months backwards.",
+          "qualification": "The study reported the items separately. It does not tell us how many passed both. Two normal items do not rule out dementia or mild cognitive impairment.",
+          "sources": [
+            "4at-guide",
+            "nihr",
+            "4at-cognition"
+          ]
+        },
+        {
+          "id": "recorded-dementia",
+          "label": "A total score of zero and recorded dementia",
+          "claim": "In a Scottish cohort of 62,188 emergency medical admissions with a recorded 4AT, 1,476 of 37,525 admissions with a total score of zero (3.9%) had dementia recorded. The figure refers to the whole 4AT, not just its two cognitive items.",
+          "qualification": "These were admissions, some from the same person. Routine records can miss dementia. Ask about persistent decline in daily life even when the bedside tasks are performed well.",
+          "sources": [
+            "penfold"
+          ],
+          "statistics": {
+            "instrument": "Full 4AT",
+            "threshold": "Total = 0",
+            "reference": "Routinely recorded dementia on admission or newly recorded at discharge",
+            "unit": "Admissions",
+            "scored_admissions": 62188,
+            "admissions_with_total_zero": 37525,
+            "recorded_dementia_among_total_zero": 1476,
+            "percentage": 3.9,
+            "derivation": "Table 1: (1,327 + 149) / 37,525 × 100, rounded to one decimal place."
+          }
+        },
+        {
+          "id": "ed-guideline",
+          "label": "US emergency department guidelines",
+          "claim": "Recommendation 4 of the Geriatric Emergency Department Guidelines 2.0 includes the 4AT among several options for assessing older ED patients for delirium. The recommendation is conditional; the panel rated the evidence as very low certainty.",
+          "sources": [
+            "ged"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "us-practice",
+      "nav": "US hospital examples",
+      "heading": "How US hospital teams use the 4AT",
+      "intro": "Hospital teams have used the 4AT for different purposes: routine delirium screening at the emergency department door and on wards, and a staged assessment for possible dementia.",
+      "sources": [
+        "hopkins",
+        "korte",
+        "tan"
+      ],
+      "entries": [
+        {
+          "id": "bayview",
+          "label": "Johns Hopkins Bayview: emergency department",
+          "claim": "Johns Hopkins Medicine reports that Bayview ED nurses use the 4AT to screen patients aged 65 or older. The team also introduced MIND-ED, a program of non-drug interventions for delirium risks.",
+          "qualification": "This is an institutional account of one emergency department.",
+          "sources": [
+            "hopkins"
+          ]
+        },
+        {
+          "id": "chicago",
+          "label": "University of Chicago: medical and surgical wards",
+          "claim": "Korte and colleagues reported that 89.9% of eligible hospitalizations had at least one nurse-administered 4AT. Higher scores were associated with longer hospital stays.",
+          "qualification": "The completion figure refers to at least one assessment during the stay. The observational study did not test whether screening shortened stays.",
+          "sources": [
+            "korte"
+          ],
+          "statistics": {
+            "measure": "At least one 4AT during hospitalization",
+            "unit": "Hospitalizations",
+            "with_score": 5585,
+            "without_score": 628,
+            "percentage": 89.9
+          }
+        },
+        {
+          "id": "staged-screening",
+          "label": "A staged approach to possible dementia",
+          "claim": "In a Cedars-Sinai-led study across eight medical and surgical units, the team combined existing electronic record information with the 4AT and the AD8 informant interview. The program screened 83.3% of 11,180 hospitalizations.",
+          "qualification": "This is coverage of the combined program. A positive screen for possible dementia still requires clinical assessment.",
+          "sources": [
+            "tan"
+          ],
+          "statistics": {
+            "measure": "Screening coverage of multicomponent program",
+            "unit": "Hospitalizations",
+            "hospitalizations": 11180,
+            "units": 8,
+            "percentage": 83.3
+          }
+        }
+      ]
+    },
+    {
+      "id": "implementation",
+      "nav": "Local implementation",
+      "heading": "Putting the result into practice",
+      "intro": "A ward introducing the 4AT needs to decide who assesses the patient, who reviews the result and how the next team will know what to do. The following are suggestions for a local pilot.",
+      "sources": [],
+      "entries": [
+        {
+          "id": "local-pathway",
+          "label": "Agree who does what",
+          "claim": "Specify whom to assess, when to reassess and who reviews an abnormal result. Use the official form and scoring. Staff need no special 4AT training, but they do need to understand delirium and the local response.",
+          "sources": [
+            "4at-form",
+            "4at-guide",
+            "4at-response"
+          ]
+        },
+        {
+          "id": "local-record",
+          "label": "Document the action",
+          "claim": "Record item scores, total, date and time, information about the person’s usual cognition, and who reviewed the finding. For ongoing concerns at discharge, record the follow-up plan, the responsible clinician and what was communicated to the patient, family or receiving team.",
+          "sources": [
+            "4at-guide",
+            "4at-response",
+            "cms-guide"
+          ]
+        },
+        {
+          "id": "local-audit",
+          "label": "Check whether a response follows",
+          "claim": "Count the proportion of eligible admissions assessed, of positive screens reviewed within the agreed interval, and of patients with ongoing concerns who had a follow-up plan at discharge. Each proportion has a different denominator. Also ask staff how much time assessment and follow-up took.",
+          "sources": [],
+          "kind": "Local implementation suggestion"
+        },
+        {
+          "id": "existing-cam",
+          "label": "If the unit already uses CAM",
+          "claim": "CMS permits suitable validated tools. A unit with an established Confusion Assessment Method (CAM) pathway can review its completion rates and clinical response before deciding whether to change. A prospective study compared the 4AT with the standard CAM; its findings do not apply automatically to other CAM versions.",
+          "sources": [
+            "cms-guide",
+            "shenkin"
+          ]
+        },
+        {
+          "id": "ehr-reuse",
+          "label": "Using the 4AT in the electronic health record",
+          "claim": "The 4AT is available under Creative Commons Attribution 4.0 (CC BY 4.0), with no instrument fee. Retain the scoring rules and attribution when implementing it in the electronic health record (EHR). The developers provide the current form and wording for attribution.",
+          "sources": [
+            "4at-reuse",
+            "4at-form"
+          ]
+        }
+      ]
+    }
+  ],
+  "sources": {
+    "ihi-overview": {
+      "publisher": "Institute for Healthcare Improvement (IHI)",
+      "title": "What Does It Mean to Be an Age-Friendly Health System? Hospital 4Ms overview",
+      "label": "IHI hospital 4Ms overview",
+      "url": "https://241684.fs1.hubspotusercontent-na1.net/hubfs/241684/Age-Friendly/Resources/4Ms%20Overview/AgeFriendly_4MsOverviewHospital.pdf",
+      "locator": "Hospital actions, Mentation"
+    },
+    "ihi-tools": {
+      "publisher": "Institute for Healthcare Improvement (IHI)",
+      "title": "Age-Friendly Screening and Assessment Tools",
+      "label": "IHI screening tools, p. 8",
+      "url": "https://241684.fs1.hubspotusercontent-na1.net/hubfs/241684/Age-Friendly/Resources/Recognition%20Resources/AFHS_ScreeningAssessmentTools_Apr2026.pdf#page=8",
+      "locator": "April 2026, p. 8, Delirium"
+    },
+    "ihi-hospital-form": {
+      "publisher": "Institute for Healthcare Improvement (IHI)",
+      "title": "4Ms Care Description Worksheet: Hospital Form",
+      "label": "Hospital form, p. 9",
+      "url": "https://forms.ihi.org/hubfs/Hospital%204Ms%20Description%20Form.pdf#page=9",
+      "locator": "July 2026, Mentation: Delirium"
+    },
+    "ihi-cms-form": {
+      "publisher": "Institute for Healthcare Improvement (IHI)",
+      "title": "4Ms Care Description Worksheet: Hospital Form, Age-Friendly CMS Hospital Measure",
+      "label": "Hospital with CMS Measures form, p. 10",
+      "url": "https://241684.fs1.hubspotusercontent-na1.net/hubfs/241684/Age-Friendly/PDF%20Forms/CMS%20Hospital%204Ms%20Description%20Form.pdf#page=10",
+      "locator": "July 2026, Mentation: Delirium"
+    },
+    "ihi-recognition": {
+      "publisher": "Institute for Healthcare Improvement (IHI)",
+      "title": "Age-Friendly Health Systems Recognition",
+      "label": "IHI recognition and current forms",
+      "url": "https://www.ihi.org/partner/initiatives/age-friendly-health-systems/recognition"
+    },
+    "cms-guide": {
+      "publisher": "Centers for Medicare & Medicaid Services (CMS)",
+      "title": "Attestation Guide for the Age Friendly Hospital Measure in CMS Quality Reporting",
+      "label": "CMS attestation guide, pp. 1, 4–6",
+      "url": "https://qualitynet.cms.gov/files/68655e95ca63cd1df102d7c3?filename=AG_AgeFriendly.pdf",
+      "locator": "Scoring, p. 1; Domain 3, pp. 4–6; examples in Tables X and Y"
+    },
+    "cms-program": {
+      "publisher": "Centers for Medicare & Medicaid Services (CMS)",
+      "title": "Hospital Inpatient Quality Reporting (IQR) Program Measures",
+      "label": "CMS QualityNet measure specifications",
+      "url": "https://qualitynet.cms.gov/inpatient/iqr/measures",
+      "locator": "Web-Based Data Collection: Age Friendly Hospital"
+    },
+    "cms-data": {
+      "publisher": "Centers for Medicare & Medicaid Services (CMS)",
+      "title": "Hospitals: Timely & effective care",
+      "label": "CMS measure description and scoring",
+      "url": "https://data.cms.gov/provider-data/topics/hospitals/timely-effective-care",
+      "locator": "Age Friendly Hospital"
+    },
+    "4at-guide": {
+      "publisher": "4AT developers",
+      "title": "4AT user guide",
+      "label": "4AT scoring guide",
+      "url": "https://www.the4at.com/userguide"
+    },
+    "4at-form": {
+      "publisher": "4AT developers",
+      "title": "Download the 4AT",
+      "label": "Official 4AT form",
+      "url": "https://www.the4at.com/4at-download"
+    },
+    "4at-response": {
+      "publisher": "4AT developers",
+      "title": "What to do after a positive 4AT",
+      "label": "Clinical response to a positive 4AT",
+      "url": "https://www.the4at.com/after-a-positive-4at"
+    },
+    "4at-reuse": {
+      "publisher": "4AT developers",
+      "title": "4AT attribution and reuse",
+      "label": "4AT attribution and reuse",
+      "url": "https://www.the4at.com/attribution"
+    },
+    "4at-cognition": {
+      "publisher": "4AT developers",
+      "title": "The 4AT’s role in screening for cognitive impairment and dementia",
+      "label": "4AT guide to cognition and dementia",
+      "url": "https://www.the4at.com/4at-cognitive-assessment-dementia"
+    },
+    "tieges": {
+      "publisher": "Age and Ageing",
+      "title": "Diagnostic accuracy of the 4AT for delirium detection in older adults: systematic review and meta-analysis",
+      "label": "Tieges et al., 2021",
+      "url": "https://www.pure.ed.ac.uk/ws/files/179444554/Diagnostic_Accuracy_of_the_4AT.pdf",
+      "doi": "10.1093/ageing/afaa224",
+      "publication_year": 2021,
+      "open_access_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8099016/",
+      "machine_readable_url": "https://www.ncbi.nlm.nih.gov/research/bionlp/RESTful/pmcoa.cgi/BioC_xml/PMC8099016/unicode"
+    },
+    "nihr": {
+      "publisher": "NIHR Health Technology Assessment",
+      "title": "The 4 ‘A’s test for detecting delirium in acute medical patients: a diagnostic accuracy study",
+      "label": "MacLullich et al., 2019, Tables 8–9",
+      "url": "https://eprints.whiterose.ac.uk/id/eprint/155582/1/2019%204AT%20report%20HTA.pdf#page=92",
+      "locator": "Chapter 5, p. 62, Tables 8–9",
+      "doi": "10.3310/hta23400",
+      "publication_year": 2019,
+      "open_access_url": "https://eprints.whiterose.ac.uk/id/eprint/155582/1/2019%204AT%20report%20HTA.pdf#page=92"
+    },
+    "penfold": {
+      "publisher": "Age and Ageing",
+      "title": "Using scores from the 4AT delirium detection tool as an indicator of possible dementia: a study of 75 221 older adult hospital admissions",
+      "label": "Penfold et al., 2025, Tables 1–2",
+      "url": "https://www.pure.ed.ac.uk/ws/portalfiles/portal/519997123/Using_scores_from_the_4AT_PENFOLD_DOA14052025_VOR_CC-BY.pdf",
+      "locator": "Tables 1 and 2",
+      "doi": "10.1093/ageing/afaf144",
+      "publication_year": 2025,
+      "open_access_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12167849/",
+      "machine_readable_url": "https://www.ncbi.nlm.nih.gov/research/bionlp/RESTful/pmcoa.cgi/BioC_xml/PMC12167849/unicode"
+    },
+    "ged": {
+      "publisher": "Academic Emergency Medicine",
+      "title": "GRADE-Based Clinical Practice Guidelines for Emergency Department Delirium Risk Stratification, Screening, and Brain Imaging in Older Patients With Suspected Delirium",
+      "label": "Lee et al., GED Guidelines 2.0",
+      "url": "https://doi.org/10.1111/acem.70167",
+      "locator": "Recommendation 4, February 2026 issue",
+      "doi": "10.1111/acem.70167",
+      "publication_year": 2026,
+      "author_summary_url": "https://gearnetwork.org/2026/02/19/clinical-practice-guideline-delirium/",
+      "machine_readable_url": "https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pubmed&id=41146403&retmode=xml"
+    },
+    "tan": {
+      "publisher": "Journal of the American Geriatrics Society",
+      "title": "A Multicomponent Approach to Screening for Dementia in Older Hospitalized Patients",
+      "label": "Tan et al., 2026",
+      "url": "https://doi.org/10.1111/jgs.70420",
+      "doi": "10.1111/jgs.70420",
+      "publication_year": 2026,
+      "pubmed_url": "https://pubmed.ncbi.nlm.nih.gov/41919357/",
+      "machine_readable_url": "https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pubmed&id=41919357&retmode=xml"
+    },
+    "korte": {
+      "publisher": "Delirium",
+      "title": "Nurse-Driven 4AT Delirium Screen and Outcomes in Hospitalized Older Adults",
+      "label": "Korte et al., 2024",
+      "url": "https://deliriumjournal.com/article/115760-nurse-driven-4at-delirium-screen-and-outcomes-in-hospitalized-older-adults",
+      "doi": "10.56392/001c.115760",
+      "publication_year": 2024,
+      "open_access_url": "https://deliriumjournal.com/article/115760.pdf"
+    },
+    "hopkins": {
+      "publisher": "Johns Hopkins Medicine",
+      "title": "Improving Delirium Care in the Emergency Department",
+      "label": "Johns Hopkins Medicine, November 2026",
+      "url": "https://www.hopkinsmedicine.org/news/articles/2026/11/improving-delirium-care-in-the-emergency-department",
+      "publication_date": "2026-11-06"
+    },
+    "shenkin": {
+      "publisher": "BMC Medicine",
+      "title": "Delirium detection in older acute medical inpatients: a multicentre prospective comparative diagnostic test accuracy study of the 4AT and the confusion assessment method",
+      "label": "Shenkin et al., 2019",
+      "url": "https://doi.org/10.1186/s12916-019-1367-9",
+      "doi": "10.1186/s12916-019-1367-9",
+      "publication_year": 2019
+    }
+  },
+  "scope": "US general hospital wards and emergency departments; clinical use of the 4AT, IHI recognition documents and the CMS Hospital Inpatient Quality Reporting structural measure.",
+  "schema_version": "1.0"
+}
