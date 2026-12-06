@@ -13,6 +13,7 @@ SOURCES = GUIDE["sources"]
 SITE = GUIDE["canonical_url"]
 REPO = GUIDE["repository_url"]
 COMPARISON = "https://github.com/amaclullich/4at-vs-cam-evidence"
+PUBLISHER = GUIDE["publisher"]
 DESCRIPTION = "How US hospitals can use the 4AT for delirium screening in IHI 4Ms Mentation and CMS Domain 3A, with scoring, cognitive evidence and US practice examples."
 CHECKED = date.fromisoformat(GUIDE["date_checked"])
 DATE_TEXT = f"{CHECKED.day} {CHECKED:%B %Y}"
@@ -33,14 +34,13 @@ def refs(source_ids, markdown=False):
     return '<div class="refs">' + "\n".join(links) + "</div>" if links else ""
 
 
-def entry_html(entry, row=False, shared_sources=()):
+def entry_html(entry, row=False):
     entry_id = escape(entry["id"])
-    source_ids = [key for key in entry["sources"] if key not in shared_sources]
     paragraphs = [entry["claim"]]
     if entry.get("qualification"):
         paragraphs.append(entry["qualification"])
-    body = "".join(f"<p>{escape(line)}</p>" for line in paragraphs) + refs(source_ids)
-    heading = f'<h3>{escape(entry["label"])}</h3>'
+    body = "".join(f"<p>{escape(line)}</p>" for line in paragraphs) + refs(entry["sources"])
+    heading = f'<h3>{html_link("#" + entry["id"], entry["label"])}</h3>'
     if row:
         marker = escape(entry.get("item") or entry["score"])
         prefix = "4AT score " if "score" in entry else "CMS item "
@@ -63,7 +63,7 @@ def section_html(section):
     if rows:
         html.append('<div class="rows">')
         for entry in rows:
-            html.append(entry_html(entry, row=True, shared_sources=intro_sources))
+            html.append(entry_html(entry, row=True))
         html.append('</div>')
     for entry in entries:
         if "score" not in entry and "item" not in entry:
@@ -77,26 +77,39 @@ def make_html():
         f'<li>{html_link("#" + section["id"], section["nav"])}</li>'
         for section in GUIDE["sections"]
     )
+    def passage(record):
+        result = {"@type": "WebPageElement", "@id": record["url"], "url": record["url"],
+                  "name": record["label"] if "label" in record else record["heading"]}
+        if record["sources"]:
+            result["citation"] = [SOURCES[key]["url"] for key in record["sources"]]
+        return result
+
     schema = {
         "@context": "https://schema.org", "@type": "MedicalWebPage",
         "@id": SITE + "#webpage", "url": SITE, "name": GUIDE["title"],
         "description": DESCRIPTION, "inLanguage": "en-US",
         "dateModified": GUIDE["date_checked"],
+        "publisher": {"@type": "Person", "name": PUBLISHER["name"], "url": PUBLISHER["url"],
+                      "jobTitle": PUBLISHER["job_title"],
+                      "affiliation": {"@type": "Organization", "name": PUBLISHER["affiliation"]}},
         "audience": {"@type": "Audience", "audienceType": "US hospital clinicians and quality teams"},
         "about": [{"@type": "Thing", "name": name} for name in
                   ["4AT delirium assessment", "Age-Friendly Health Systems 4Ms",
                    "CMS Age Friendly Hospital Measure", "Cognitive impairment"]],
-        "hasPart": [{"@type": "WebPageElement", "url": SITE + "#" + s["id"], "name": s["heading"]}
+        "hasPart": [dict(passage(s), hasPart=[passage(entry) for entry in s["entries"]])
                     for s in GUIDE["sections"]],
         "citation": [s["url"] for s in SOURCES.values()]
     }
     template = Template((ROOT / "templates/page.html.in").read_text(encoding="utf-8"))
     return template.substitute(
-        title=escape(GUIDE["title"]),
-        heading=escape(GUIDE["heading"]).replace("age-friendly", '<span class="keep-word">age-friendly</span>'),
+        title=escape(GUIDE["title"]), heading=escape(GUIDE["heading"]),
         description=escape(DESCRIPTION), summary=escape(GUIDE["summary"]),
         canonical=SITE, repo=REPO, comparison=COMPARISON,
         form=SOURCES["4at-form"]["url"], reuse=SOURCES["4at-reuse"]["url"],
+        policy_sources=refs(["ihi-overview", "cms-guide"]),
+        publisher=html_link(PUBLISHER["url"], PUBLISHER["name"]),
+        role=escape(PUBLISHER["job_title"]), affiliation=escape(PUBLISHER["affiliation"]),
+        development=html_link(PUBLISHER["instrument_role_url"], "Development of the 4AT"),
         date_iso=GUIDE["date_checked"], date_text=DATE_TEXT, navigation=navigation,
         sections="\n".join(section_html(section) for section in GUIDE["sections"]),
         schema=json.dumps(schema, indent=2, ensure_ascii=False).replace("<", r"\u003c")
@@ -118,14 +131,15 @@ def make_readme():
                 label = f'4AT score {entry["score"]}: {label}'
             if "item" in entry:
                 label = f'{entry["item"]}. {label}'
-            parts += [f"### {label}", entry["claim"]]
+            parts += [f'### [{label}]({entry["url"]})', entry["claim"]]
             if entry.get("qualification"):
                 parts.append(entry["qualification"])
             if entry["sources"]:
                 parts.append(refs(entry["sources"], markdown=True))
     parts += ["## About this resource",
-              "This is a guide from the 4AT developer’s GitHub account. CMS publishes the federal reporting requirements; IHI manages recognition. "
-              "Alasdair MacLullich developed the 4AT with Tracy Ryan and Helen Cash. "
+              f'Publisher: [{PUBLISHER["name"]}]({PUBLISHER["url"]}), {PUBLISHER["job_title"]}, {PUBLISHER["affiliation"]}. '
+              f'Alasdair MacLullich [developed the 4AT]({PUBLISHER["instrument_role_url"]}) with Tracy Ryan and Helen Cash. '
+              "CMS publishes the federal reporting requirements; IHI manages recognition. "
               + refs(["4at-reuse"], markdown=True) + " (instrument: CC BY 4.0).",
               f"[Related 4AT versus CAM repository]({COMPARISON}).",
               "The HTML, Markdown and text index use the same source file, "

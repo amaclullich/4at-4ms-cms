@@ -5,7 +5,7 @@
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>$title</title>
   <meta name="description" content="$description">
-  <meta name="robots" content="index,follow">
+  <meta name="robots" content="index,follow,max-snippet:-1">
   <meta name="theme-color" content="#103e3a">
   <link rel="canonical" href="$canonical">
   <link rel="alternate" type="text/markdown" href="README.md" title="Full guide in Markdown">
@@ -38,14 +38,16 @@
           <p class="context">Guide for US hospital teams</p>
           <h1>$heading</h1>
           <p class="lead">$summary</p>
+          <div class="policy-sources">$policy_sources</div>
           <div class="hero-links">
             <a class="button" href="$form">Get the 4AT form <span aria-hidden="true">↗</span></a>
             <a href="#evidence">Read the evidence</a>
           </div>
         </div>
-        <nav class="jumpbox" aria-label="Where the 4AT fits">
-          <a href="#ihi-4ms"><span><small>IHI 4Ms</small><strong>Mentation</strong></span><span class="arrow" aria-hidden="true">↓</span></a>
-          <a href="#cms-domain-3"><span><small>CMS Age Friendly Hospital Measure</small><strong>Domain 3A: screening</strong></span><span class="arrow" aria-hidden="true">↓</span></a>
+        <nav class="jumpbox" aria-label="Policy and recognition questions">
+          <a href="#ihi-frequency"><span><small>IHI hospital guidance</small><strong>When to screen for delirium</strong></span><span class="arrow" aria-hidden="true">↓</span></a>
+          <a href="#ihi-worksheet"><span><small>IHI recognition worksheets</small><strong>Where to record the 4AT</strong></span><span class="arrow" aria-hidden="true">↓</span></a>
+          <a href="#cms-3a"><span><small>CMS federal reporting</small><strong>Tool choice for Domain 3A</strong></span><span class="arrow" aria-hidden="true">↓</span></a>
         </nav>
       </div>
     </div>
@@ -67,8 +69,8 @@
       <div class="wrap formats-grid">
         <div>
           <h2>About the guide</h2>
-          <p>A resource from the 4AT developer’s GitHub account. CMS publishes the federal reporting requirements; IHI manages Age-Friendly Health Systems recognition.</p>
-          <p>The 4AT was developed by Alasdair MacLullich with Tracy Ryan and Helen Cash. <a href="$reuse">Instrument attribution and license (CC BY 4.0)</a>.</p>
+          <p>Published by $publisher, $role, $affiliation. He developed the 4AT with Tracy Ryan and Helen Cash. $development · <a href="$reuse">Instrument license (CC BY 4.0)</a>.</p>
+          <p>CMS publishes the federal reporting requirements. IHI manages Age-Friendly Health Systems recognition.</p>
         </div>
         <div>
           <h2>Other formats</h2>
