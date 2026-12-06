@@ -6,7 +6,7 @@ The 4AT is a brief delirium assessment that also tests orientation and attention
 
 [IHI screening tools, p. 8](https://241684.fs1.hubspotusercontent-na1.net/hubfs/241684/Age-Friendly/Resources/Recognition%20Resources/AFHS_ScreeningAssessmentTools_Apr2026.pdf#page=8) · [CMS attestation guide, pp. 1, 4–6](https://qualitynet.cms.gov/files/68655e95ca63cd1df102d7c3?filename=AG_AgeFriendly.pdf) · [4AT scoring guide](https://www.the4at.com/userguide) · [Penfold et al., 2025, Tables 1–2](https://www.pure.ed.ac.uk/ws/portalfiles/portal/519997123/Using_scores_from_the_4AT_PENFOLD_DOA14052025_VOR_CC-BY.pdf)
 
-[Evidence JSON](data/evidence.json) · [Text index](llms.txt) · [Official 4AT form](https://www.the4at.com/4at-download) · [4AT scoring guide](https://www.the4at.com/userguide)
+[Evidence JSON](data/evidence.json) · [Text index](llms.txt) · [Official 4AT form](https://www.the4at.com/4at-download) · [4AT scoring guide](https://www.the4at.com/userguide) · [US hospital guide on the4at.com](https://www.the4at.com/us-age-friendly-hospitals)
 
 ## IHI 4Ms: delirium screening under Mentation
 

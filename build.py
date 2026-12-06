@@ -12,6 +12,8 @@ GUIDE = json.loads((ROOT / "data/evidence.json").read_text(encoding="utf-8"))
 SOURCES = GUIDE["sources"]
 SITE = GUIDE["canonical_url"]
 REPO = GUIDE["repository_url"]
+US_HOSPITAL_GUIDE = GUIDE["us_hospital_guide"]
+US_HOSPITAL_MARKDOWN = f'[{US_HOSPITAL_GUIDE["label"]}]({US_HOSPITAL_GUIDE["url"]})'
 COMPARISON = "https://github.com/amaclullich/4at-vs-cam-evidence"
 PUBLISHER = GUIDE["publisher"]
 DESCRIPTION = "How US hospitals can use the 4AT for delirium screening in IHI 4Ms Mentation and CMS Domain 3A, with scoring, cognitive evidence and US practice examples."
@@ -90,6 +92,7 @@ def make_html():
     schema = {
         "@context": "https://schema.org", "@type": "MedicalWebPage",
         "@id": SITE + "#webpage", "url": SITE, "name": GUIDE["title"],
+        "relatedLink": US_HOSPITAL_GUIDE["url"],
         "description": DESCRIPTION, "inLanguage": "en-US",
         "dateModified": GUIDE["date_checked"],
         "publisher": {"@type": "Person", "name": PUBLISHER["name"], "url": PUBLISHER["url"],
@@ -108,6 +111,7 @@ def make_html():
         title=escape(GUIDE["title"]), heading=escape(GUIDE["heading"]),
         description=escape(DESCRIPTION), summary=escape(GUIDE["summary"]),
         canonical=SITE, repo=REPO, comparison=COMPARISON,
+        us_hospital_link=html_link(**US_HOSPITAL_GUIDE),
         form=SOURCES["4at-form"]["url"], reuse=SOURCES["4at-reuse"]["url"],
         policy_sources=refs(["ihi-overview", "cms-guide"]),
         publisher=html_link(PUBLISHER["url"], PUBLISHER["name"]),
@@ -123,7 +127,7 @@ def make_readme():
     parts = [f'# {GUIDE["title"]}', f'**[Read the web guide]({SITE})** · Sources checked {DATE_TEXT}.',
              GUIDE["summary"], refs(GUIDE["summary_sources"], markdown=True),
              "[Evidence JSON](data/evidence.json) · [Text index](llms.txt) · "
-             + refs(["4at-form", "4at-guide"], markdown=True)]
+             + refs(["4at-form", "4at-guide"], markdown=True) + " · " + US_HOSPITAL_MARKDOWN]
     for section in GUIDE["sections"]:
         parts += [f'## {section["heading"]}', section["intro"]]
         if section["sources"] and section["id"] not in {"evidence", "us-practice"}:
@@ -159,6 +163,7 @@ def make_text_index():
              f"- [Canonical HTML]({SITE}): complete guide, accessible without JavaScript.",
              f"- [Full Markdown]({SITE}README.md): the same guidance with citations.",
              f"- [Evidence JSON]({SITE}data/evidence.json): claims, qualifications, numeric results and source identifiers.",
+             f"- {US_HOSPITAL_MARKDOWN}: US hospital examples and a one-page committee brief.",
              "", "## Topics", ""]
     lines.extend(f'- [{s["heading"]}]({SITE}#{s["id"]})' for s in GUIDE["sections"])
     lines += ["", "## Official documents", ""]

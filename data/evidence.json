@@ -5,6 +5,10 @@
   "date_checked": "2026-12-06",
   "canonical_url": "https://amaclullich.github.io/4at-4ms-cms/",
   "repository_url": "https://github.com/amaclullich/4at-4ms-cms",
+  "us_hospital_guide": {
+    "label": "US hospital guide on the4at.com",
+    "url": "https://www.the4at.com/us-age-friendly-hospitals"
+  },
   "summary": "The 4AT is a brief delirium assessment that also tests orientation and attention. IHI lists the 4AT for hospital delirium screening under Mentation, one of the 4Ms. CMS allows hospitals to choose a suitable validated tool for Domain 3A of its Age Friendly Hospital Measure. The 4AT can help assess mentation; it does not cover mobility or malnutrition, and a 4AT score does not diagnose dementia.",
   "summary_sources": [
     "ihi-tools",

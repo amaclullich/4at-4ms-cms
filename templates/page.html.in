@@ -43,6 +43,7 @@
           <div class="hero-links">
             <a class="button" href="$form">Get the 4AT form <span aria-hidden="true">↗</span></a>
             <a href="#evidence">Read the evidence</a>
+            $us_hospital_link
           </div>
         </div>
         <nav class="jumpbox" aria-label="Policy and recognition questions">

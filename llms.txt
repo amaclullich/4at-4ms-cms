@@ -9,6 +9,7 @@ Sources checked: 6 December 2026.
 - [Canonical HTML](https://amaclullich.github.io/4at-4ms-cms/): complete guide, accessible without JavaScript.
 - [Full Markdown](https://amaclullich.github.io/4at-4ms-cms/README.md): the same guidance with citations.
 - [Evidence JSON](https://amaclullich.github.io/4at-4ms-cms/data/evidence.json): claims, qualifications, numeric results and source identifiers.
+- [US hospital guide on the4at.com](https://www.the4at.com/us-age-friendly-hospitals): US hospital examples and a one-page committee brief.
 
 ## Topics
 
