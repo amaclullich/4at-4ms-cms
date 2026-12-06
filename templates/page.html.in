@@ -41,7 +41,7 @@
           <p class="lead">$summary</p>
           <div class="policy-sources">$policy_sources</div>
           <div class="hero-links">
-            <a class="button" href="$form">Get the 4AT form <span aria-hidden="true">↗</span></a>
+            <a class="button" href="$form">Download the 4AT <span aria-hidden="true">↗</span></a>
             <a href="#evidence">Read the evidence</a>
             $us_hospital_link
           </div>
