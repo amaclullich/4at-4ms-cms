@@ -6,6 +6,7 @@
   <title>$title</title>
   <meta name="description" content="$description">
   <meta name="robots" content="index,follow,max-snippet:-1">
+  <meta name="google-site-verification" content="hnWh-N9Kd0pDa9Wmgtn5Py3wj8kq7nzg-cPJIuiRPJc" />
   <meta name="theme-color" content="#103e3a">
   <link rel="canonical" href="$canonical">
   <link rel="alternate" type="text/markdown" href="README.md" title="Full guide in Markdown">
