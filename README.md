@@ -74,6 +74,8 @@ On a general ward or in the emergency department, the four items are alertness, 
 
 A total 4AT score of 4 or more suggests possible delirium, including in someone with dementia. Arrange prompt clinical assessment, look for acute causes, assess the patient’s needs and start appropriate care.
 
+Optional nursing resource: [ACE-T nursing form](https://theace-t.com/downloads.html).
+
 [4AT scoring guide](https://www.the4at.com/userguide) · [Clinical response to a positive 4AT](https://www.the4at.com/after-a-positive-4at)
 
 ### [4AT score 1–3: Possible cognitive impairment](https://amaclullich.github.io/4at-4ms-cms/#score-1-to-3)

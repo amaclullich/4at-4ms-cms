@@ -123,6 +123,10 @@
         {
           "id": "score-4-plus",
           "label": "Possible delirium",
+          "optional_resource": {
+            "label": "ACE-T nursing form",
+            "url": "https://theace-t.com/downloads.html"
+          },
           "claim": "A total 4AT score of 4 or more suggests possible delirium, including in someone with dementia. Arrange prompt clinical assessment, look for acute causes, assess the patient’s needs and start appropriate care.",
           "sources": [
             "4at-guide",

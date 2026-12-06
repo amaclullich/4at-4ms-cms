@@ -39,7 +39,10 @@ def entry_html(entry, row=False):
     paragraphs = [entry["claim"]]
     if entry.get("qualification"):
         paragraphs.append(entry["qualification"])
-    body = "".join(f"<p>{escape(line)}</p>" for line in paragraphs) + refs(entry["sources"])
+    body = "".join(f"<p>{escape(line)}</p>" for line in paragraphs)
+    if resource := entry.get("optional_resource"):
+        body += f'<p>Optional nursing resource: {html_link(resource["url"], resource["label"])}.</p>'
+    body += refs(entry["sources"])
     heading = f'<h3>{html_link("#" + entry["id"], entry["label"])}</h3>'
     if row:
         marker = escape(entry.get("item") or entry["score"])
@@ -134,6 +137,8 @@ def make_readme():
             parts += [f'### [{label}]({entry["url"]})', entry["claim"]]
             if entry.get("qualification"):
                 parts.append(entry["qualification"])
+            if resource := entry.get("optional_resource"):
+                parts.append(f'Optional nursing resource: [{resource["label"]}]({resource["url"]}).')
             if entry["sources"]:
                 parts.append(refs(entry["sources"], markdown=True))
     parts += ["## About this resource",
