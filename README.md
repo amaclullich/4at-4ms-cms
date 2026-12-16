@@ -1,6 +1,6 @@
 # 4AT for the IHI 4Ms and the CMS Age Friendly Hospital Measure
 
-**[Read the web guide](https://amaclullich.github.io/4at-4ms-cms/)** · Sources checked 6 December 2026.
+**[Read the web guide](https://amaclullich.github.io/4at-4ms-cms/)** · Sources checked 16 December 2026.
 
 The 4AT is a brief delirium assessment that also tests orientation and attention. IHI lists the 4AT for hospital delirium screening under Mentation, one of the 4Ms. CMS allows hospitals to choose a suitable validated tool for Domain 3A of its Age Friendly Hospital Measure. The 4AT can help assess mentation; it does not cover mobility or malnutrition, and a 4AT score does not diagnose dementia.
 
@@ -40,9 +40,9 @@ The Centers for Medicare & Medicaid Services (CMS) uses the Age Friendly Hospita
 
 CMS does not require the 4AT or any particular instrument. A hospital can use the 4AT to detect possible delirium and flag cognitive difficulty as part of mentation screening in Domain 3A. The same item also requires validated screening for mobility and malnutrition.
 
-CMS advises screening ideally at admission, before major procedures or treatments, and/or when clinical status changes significantly. The CMS guide allows suitable validated instruments beyond its examples; it does not specifically list the 4AT.
+CMS advises screening ideally on admission, before major procedures, and/or when clinical status changes significantly. Hospitals may choose suitable validated instruments beyond the examples in the CMS guide.
 
-[CMS attestation guide, pp. 1, 4–6](https://qualitynet.cms.gov/files/68655e95ca63cd1df102d7c3?filename=AG_AgeFriendly.pdf) · [4AT scoring guide](https://www.the4at.com/userguide)
+[CMS measure, Table IX.C-1](https://www.johnahartford.org/images/uploads/resources/Age-Friendly-Hospital-Measure-Domains-2024-Final-Rule-p-1428.pdf) · [CMS attestation guide, pp. 1, 4–6](https://qualitynet.cms.gov/files/68655e95ca63cd1df102d7c3?filename=AG_AgeFriendly.pdf) · [4AT scoring guide](https://www.the4at.com/userguide)
 
 ### [3B. Management plans and discharge communication](https://amaclullich.github.io/4at-4ms-cms/#cms-3b)
 
@@ -80,17 +80,17 @@ Optional nursing resource: [ACE-T nursing form](https://theace-t.com/downloads.h
 
 ### [4AT score 1–3: Possible cognitive impairment](https://amaclullich.github.io/4at-4ms-cms/#score-1-to-3)
 
-A total 4AT score of 1–3 suggests possible cognitive impairment. Ask about usual function and cognition. Assess for delirium if there is clinical concern and arrange further cognitive assessment or follow-up when indicated.
+A total 4AT score of 1–3 suggests possible cognitive impairment. Ask someone who knows the patient about usual cognition, daily function and recent changes. Assess any recent change promptly for delirium. Arrange more detailed cognitive testing at an appropriate time and document the follow-up plan.
 
-[4AT scoring guide](https://www.the4at.com/userguide) · [4AT guide to cognition and dementia](https://www.the4at.com/4at-cognitive-assessment-dementia)
+[Official 4AT form](https://www.the4at.com/4at-download) · [4AT scoring guide](https://www.the4at.com/userguide) · [4AT guide to cognition and dementia](https://www.the4at.com/4at-cognitive-assessment-dementia)
 
 ### [4AT score 0: Delirium less likely](https://amaclullich.github.io/4at-4ms-cms/#score-zero)
 
-A total 4AT score of zero makes delirium and moderate to severe cognitive impairment less likely. Reassess if symptoms fluctuate, staff notice a change or family describe a decline.
+A total 4AT score of zero makes delirium and severe cognitive impairment less likely. Reassess if symptoms fluctuate, staff notice a change or family describe a decline.
 
 A zero does not exclude delirium or dementia.
 
-[4AT scoring guide](https://www.the4at.com/userguide) · [4AT guide to cognition and dementia](https://www.the4at.com/4at-cognitive-assessment-dementia)
+[Official 4AT form](https://www.the4at.com/4at-download) · [4AT scoring guide](https://www.the4at.com/userguide) · [4AT guide to cognition and dementia](https://www.the4at.com/4at-cognitive-assessment-dementia)
 
 ### [If illness prevents testing](https://amaclullich.github.io/4at-4ms-cms/#untestable)
 
@@ -154,15 +154,15 @@ This is an institutional account of one emergency department.
 
 Korte and colleagues reported that 89.9% of eligible hospitalizations had at least one nurse-administered 4AT. Higher scores were associated with longer hospital stays.
 
-The completion figure refers to at least one assessment during the stay. The observational study did not test whether screening shortened stays.
+Among patients who survived to discharge, 57% of those whose highest 4AT score during their stay was 1–3 went home, compared with 88% of those whose highest score was 0.
 
 [Korte et al., 2024](https://deliriumjournal.com/article/115760-nurse-driven-4at-delirium-screen-and-outcomes-in-hospitalized-older-adults)
 
 ### [A staged approach to possible dementia](https://amaclullich.github.io/4at-4ms-cms/#staged-screening)
 
-In a Cedars-Sinai-led study across eight medical and surgical units, the team combined existing electronic record information with the 4AT and the AD8 informant interview. The program screened 83.3% of 11,180 hospitalizations.
+At Cedars-Sinai, staff checked for known dementia across 11,180 hospitalizations on eight medical and surgical units. Nurses completed the 4AT in 7,637 of 9,168 eligible hospitalizations (83.3%). A score above zero prompted an AD8 interview. Nurses continued to use the Confusion Assessment Method (CAM) for delirium.
 
-This is coverage of the combined program. A positive screen for possible dementia still requires clinical assessment.
+Of the 1,718 hospitalizations with scores above zero, 1,488 included an AD8 interview. In 480 of these, the patient met the study definition of potential dementia.
 
 [Tan et al., 2026](https://doi.org/10.1111/jgs.70420)
 

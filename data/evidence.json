@@ -2,7 +2,7 @@
   "title": "4AT for the IHI 4Ms and the CMS Age Friendly Hospital Measure",
   "heading": "The 4AT for the IHI 4Ms and CMS Domain 3",
   "audience": "US hospital teams",
-  "date_checked": "2026-12-06",
+  "date_checked": "2026-12-16",
   "canonical_url": "https://amaclullich.github.io/4at-4ms-cms/",
   "repository_url": "https://github.com/amaclullich/4at-4ms-cms",
   "us_hospital_guide": {
@@ -71,8 +71,9 @@
           "id": "cms-3a",
           "label": "Does CMS require the 4AT for mentation screening?",
           "claim": "CMS does not require the 4AT or any particular instrument. A hospital can use the 4AT to detect possible delirium and flag cognitive difficulty as part of mentation screening in Domain 3A. The same item also requires validated screening for mobility and malnutrition.",
-          "qualification": "CMS advises screening ideally at admission, before major procedures or treatments, and/or when clinical status changes significantly. The CMS guide allows suitable validated instruments beyond its examples; it does not specifically list the 4AT.",
+          "qualification": "CMS advises screening ideally on admission, before major procedures, and/or when clinical status changes significantly. Hospitals may choose suitable validated instruments beyond the examples in the CMS guide.",
           "sources": [
+            "cms-rule",
             "cms-guide",
             "4at-guide"
           ],
@@ -142,8 +143,9 @@
         {
           "id": "score-1-to-3",
           "label": "Possible cognitive impairment",
-          "claim": "A total 4AT score of 1–3 suggests possible cognitive impairment. Ask about usual function and cognition. Assess for delirium if there is clinical concern and arrange further cognitive assessment or follow-up when indicated.",
+          "claim": "A total 4AT score of 1–3 suggests possible cognitive impairment. Ask someone who knows the patient about usual cognition, daily function and recent changes. Assess any recent change promptly for delirium. Arrange more detailed cognitive testing at an appropriate time and document the follow-up plan.",
           "sources": [
+            "4at-form",
             "4at-guide",
             "4at-cognition"
           ],
@@ -153,9 +155,10 @@
         {
           "id": "score-zero",
           "label": "Delirium less likely",
-          "claim": "A total 4AT score of zero makes delirium and moderate to severe cognitive impairment less likely. Reassess if symptoms fluctuate, staff notice a change or family describe a decline.",
+          "claim": "A total 4AT score of zero makes delirium and severe cognitive impairment less likely. Reassess if symptoms fluctuate, staff notice a change or family describe a decline.",
           "qualification": "A zero does not exclude delirium or dementia.",
           "sources": [
+            "4at-form",
             "4at-guide",
             "4at-cognition"
           ],
@@ -295,7 +298,7 @@
           "id": "chicago",
           "label": "University of Chicago: medical and surgical wards",
           "claim": "Korte and colleagues reported that 89.9% of eligible hospitalizations had at least one nurse-administered 4AT. Higher scores were associated with longer hospital stays.",
-          "qualification": "The completion figure refers to at least one assessment during the stay. The observational study did not test whether screening shortened stays.",
+          "qualification": "Among patients who survived to discharge, 57% of those whose highest 4AT score during their stay was 1–3 went home, compared with 88% of those whose highest score was 0.",
           "sources": [
             "korte"
           ],
@@ -304,24 +307,34 @@
             "unit": "Hospitalizations",
             "with_score": 5585,
             "without_score": 628,
-            "percentage": 89.9
+            "percentage": 89.9,
+            "discharged_home_among_survivors_by_highest_score": {
+              "unit": "Percent",
+              "1–3": 57.3,
+              "0": 87.9
+            }
           },
           "url": "https://amaclullich.github.io/4at-4ms-cms/#chicago"
         },
         {
           "id": "staged-screening",
           "label": "A staged approach to possible dementia",
-          "claim": "In a Cedars-Sinai-led study across eight medical and surgical units, the team combined existing electronic record information with the 4AT and the AD8 informant interview. The program screened 83.3% of 11,180 hospitalizations.",
-          "qualification": "This is coverage of the combined program. A positive screen for possible dementia still requires clinical assessment.",
+          "claim": "At Cedars-Sinai, staff checked for known dementia across 11,180 hospitalizations on eight medical and surgical units. Nurses completed the 4AT in 7,637 of 9,168 eligible hospitalizations (83.3%). A score above zero prompted an AD8 interview. Nurses continued to use the Confusion Assessment Method (CAM) for delirium.",
+          "qualification": "Of the 1,718 hospitalizations with scores above zero, 1,488 included an AD8 interview. In 480 of these, the patient met the study definition of potential dementia.",
           "sources": [
             "tan"
           ],
           "statistics": {
-            "measure": "Screening coverage of multicomponent program",
+            "measure": "4AT completion among eligible hospitalizations",
             "unit": "Hospitalizations",
             "hospitalizations": 11180,
             "units": 8,
-            "percentage": 83.3
+            "eligible": 9168,
+            "screened_with_4at": 7637,
+            "percentage": 83.3,
+            "above_zero": 1718,
+            "ad8_completed": 1488,
+            "potential_dementia": 480
           },
           "url": "https://amaclullich.github.io/4at-4ms-cms/#staged-screening"
         }
@@ -525,7 +538,8 @@
       "doi": "10.1111/jgs.70420",
       "publication_year": 2026,
       "pubmed_url": "https://pubmed.ncbi.nlm.nih.gov/41919357/",
-      "machine_readable_url": "https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pubmed&id=41919357&retmode=xml"
+      "machine_readable_url": "https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pubmed&id=41919357&retmode=xml",
+      "locator": "Sections 2.3, 2.4 and 3.2"
     },
     "korte": {
       "publisher": "Delirium",
@@ -534,7 +548,8 @@
       "url": "https://deliriumjournal.com/article/115760-nurse-driven-4at-delirium-screen-and-outcomes-in-hospitalized-older-adults",
       "doi": "10.56392/001c.115760",
       "publication_year": 2024,
-      "open_access_url": "https://deliriumjournal.com/article/115760.pdf"
+      "open_access_url": "https://deliriumjournal.com/article/115760.pdf",
+      "locator": "Table 1 and results"
     },
     "hopkins": {
       "publisher": "Johns Hopkins Medicine",
@@ -550,6 +565,13 @@
       "url": "https://doi.org/10.1186/s12916-019-1367-9",
       "doi": "10.1186/s12916-019-1367-9",
       "publication_year": 2019
+    },
+    "cms-rule": {
+      "publisher": "Centers for Medicare & Medicaid Services",
+      "title": "The Age Friendly Hospital Measure’s Five Domain Attestations",
+      "label": "CMS measure, Table IX.C-1",
+      "url": "https://www.johnahartford.org/images/uploads/resources/Age-Friendly-Hospital-Measure-Domains-2024-Final-Rule-p-1428.pdf",
+      "locator": "Domain 3, item 3A"
     }
   },
   "scope": "US general hospital wards and emergency departments; clinical use of the 4AT, IHI recognition documents and the CMS Hospital Inpatient Quality Reporting structural measure.",
