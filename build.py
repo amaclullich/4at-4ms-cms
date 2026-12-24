@@ -94,7 +94,7 @@ def make_html():
         "@id": SITE + "#webpage", "url": SITE, "name": GUIDE["title"],
         "relatedLink": US_HOSPITAL_GUIDE["url"],
         "description": DESCRIPTION, "inLanguage": "en-US",
-        "dateModified": GUIDE["date_checked"],
+        "dateModified": GUIDE["date_modified"],
         "publisher": {"@type": "Person", "name": PUBLISHER["name"], "url": PUBLISHER["url"],
                       "jobTitle": PUBLISHER["job_title"],
                       "affiliation": {"@type": "Organization", "name": PUBLISHER["affiliation"]}},
@@ -178,5 +178,5 @@ if __name__ == "__main__":
     write("llms.txt", make_text_index())
     write("sitemap.xml", '<?xml version="1.0" encoding="UTF-8"?>\n'
           '<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n'
-          f'  <url><loc>{escape(SITE)}</loc><lastmod>{CHECKED.isoformat()}</lastmod></url>\n'
+          f'  <url><loc>{escape(SITE)}</loc><lastmod>{GUIDE["date_modified"]}</lastmod></url>\n'
           '</urlset>')

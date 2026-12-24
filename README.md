@@ -10,7 +10,7 @@ The 4AT is a brief delirium assessment that also tests orientation and attention
 
 ## IHI 4Ms: delirium screening under Mentation
 
-In the Institute for Healthcare Improvement (IHI) Age-Friendly Health Systems framework, teams address four areas together: What Matters, Medication, Mentation and Mobility. Mentation includes delirium, dementia and depression. The 4AT is an option for detecting delirium; it does not assess depression.
+In the Institute for Healthcare Improvement (IHI) Age-Friendly Health Systems framework, teams address four areas together: What Matters, Medication, Mentation and Mobility. Mentation includes delirium, dementia and depression. The 4AT is an option for detecting delirium. For depression, use a separate tool such as the five-item Geriatric Depression Scale.
 
 [IHI hospital 4Ms overview](https://241684.fs1.hubspotusercontent-na1.net/hubfs/241684/Age-Friendly/Resources/4Ms%20Overview/AgeFriendly_4MsOverviewHospital.pdf) · [IHI screening tools, p. 8](https://241684.fs1.hubspotusercontent-na1.net/hubfs/241684/Age-Friendly/Resources/Recognition%20Resources/AFHS_ScreeningAssessmentTools_Apr2026.pdf#page=8) · [4AT scoring guide](https://www.the4at.com/userguide)
 
@@ -24,7 +24,7 @@ The 12-hour interval applies to IHI’s hospital guidance. CMS does not require 
 
 ### [Where does the 4AT go on the IHI recognition worksheet?](https://amaclullich.github.io/4at-4ms-cms/#ihi-worksheet)
 
-On IHI’s July 2026 hospital worksheets, a team using the 4AT as its only delirium tool should select “Other” and write “4AT”. IHI lists the 4AT in its screening guide, but neither worksheet has a 4AT checkbox. IHI reviews an “Other”-only selection.
+On IHI’s July 2026 hospital worksheets, a team using the 4AT as its only delirium tool should select “Other” and write “4AT”. IHI lists the 4AT in its screening guide and reviews entries when only “Other” is selected.
 
 Check IHI’s current forms when applying. Even the worksheet titled “Hospital with CMS Measures” is for IHI recognition. Hospitals submit their federal attestation separately to CMS.
 
@@ -36,9 +36,9 @@ The Centers for Medicare & Medicaid Services (CMS) uses the Age Friendly Hospita
 
 [CMS attestation guide, pp. 1, 4–6](https://qualitynet.cms.gov/files/68655e95ca63cd1df102d7c3?filename=AG_AgeFriendly.pdf) · [CMS measure description and scoring](https://data.cms.gov/provider-data/topics/hospitals/timely-effective-care) · [CMS QualityNet measure specifications](https://qualitynet.cms.gov/inpatient/iqr/measures)
 
-### [3A. Does CMS require the 4AT for mentation screening?](https://amaclullich.github.io/4at-4ms-cms/#cms-3a)
+### [3A. Can a hospital use the 4AT for CMS mentation screening?](https://amaclullich.github.io/4at-4ms-cms/#cms-3a)
 
-CMS does not require the 4AT or any particular instrument. A hospital can use the 4AT to detect possible delirium and flag cognitive difficulty as part of mentation screening in Domain 3A. The same item also requires validated screening for mobility and malnutrition.
+Yes. A hospital can use the 4AT to detect possible delirium and flag cognitive difficulty as part of mentation screening in Domain 3A. CMS leaves the choice of validated instrument to the hospital. The same item also requires validated screening for mobility and malnutrition.
 
 CMS advises screening ideally on admission, before major procedures, and/or when clinical status changes significantly. Hospitals may choose suitable validated instruments beyond the examples in the CMS guide.
 
@@ -52,7 +52,7 @@ For CMS item 3B, use a positive screen to make an individual management plan. Fo
 
 ### [3C. Falls, pressure ulcers and readmissions](https://amaclullich.github.io/4at-4ms-cms/#cms-3c)
 
-Track rates of falls, pressure ulcers and 30-day readmissions in older patients, and stratify the data as specified. Recording 4AT completion alone does not provide these outcomes.
+Track rates of falls, pressure ulcers and 30-day readmissions in older patients, and stratify the data as specified.
 
 [CMS attestation guide, pp. 1, 4–6](https://qualitynet.cms.gov/files/68655e95ca63cd1df102d7c3?filename=AG_AgeFriendly.pdf)
 
@@ -88,8 +88,6 @@ A total 4AT score of 1–3 suggests possible cognitive impairment. Ask someone w
 
 A total 4AT score of zero makes delirium and severe cognitive impairment less likely. Reassess if symptoms fluctuate, staff notice a change or family describe a decline.
 
-A zero does not exclude delirium or dementia.
-
 [Official 4AT form](https://www.the4at.com/4at-download) · [4AT scoring guide](https://www.the4at.com/userguide) · [4AT guide to cognition and dementia](https://www.the4at.com/4at-cognitive-assessment-dementia)
 
 ### [If illness prevents testing](https://amaclullich.github.io/4at-4ms-cms/#untestable)
@@ -112,29 +110,27 @@ The clinical question determines which estimate to use. For delirium, compare th
 
 For delirium detection with the full 4AT, Tieges and colleagues found pooled sensitivity of 88% (95% CI 80–93%) and specificity of 88% (95% CI 82–92%) across 17 studies and 3,702 observations.
 
-These estimates concern delirium in the settings studied. They do not measure dementia detection or the effect of screening on patient outcomes.
-
 [Tieges et al., 2021](https://www.pure.ed.ac.uk/ws/files/179444554/Diagnostic_Accuracy_of_the_4AT.pdf)
 
-### [Can normal AMT4 and months backwards scores rule out dementia?](https://amaclullich.github.io/4at-4ms-cms/#cognitive-items)
+### [How well do the AMT4 and months backwards detect possible dementia?](https://amaclullich.github.io/4at-4ms-cms/#cognitive-items)
 
-Normal results on the two 4AT cognitive items do not rule out dementia. The AMT4 asks age, date of birth, place and current year. Seven correct months backwards from December through June score zero on the attention item. In a prospective acute medical study, 15 of 47 patients who met its dementia definition (documented history or informant-rated decline) made no AMT4 errors; 12 of 47 passed months backwards.
+The AMT4 asks age, date of birth, place and current year. Seven correct months backwards from December through June score zero on the attention item. In a UK study of 392 acute medical patients, a score of 1 or 2 on the AMT4 had 68% sensitivity and 83% specificity for dementia. A score of 1 or 2 on months backwards had 74% sensitivity and 79% specificity. The study defined dementia as a documented history or informant-rated decline.
 
-The study reported the items separately. It does not tell us how many passed both. A history of decline in daily life warrants attention even after two normal scores.
+A history of decline in daily life warrants attention even after two normal scores.
 
 [4AT scoring guide](https://www.the4at.com/userguide) · [MacLullich et al., 2019, Tables 8–9](https://eprints.whiterose.ac.uk/id/eprint/155582/1/2019%204AT%20report%20HTA.pdf#page=92) · [4AT guide to cognition and dementia](https://www.the4at.com/4at-cognitive-assessment-dementia)
 
-### [Recorded dementia in admissions with a total 4AT score of zero](https://amaclullich.github.io/4at-4ms-cms/#recorded-dementia)
+### [Recorded dementia by total 4AT score](https://amaclullich.github.io/4at-4ms-cms/#recorded-dementia)
 
-In a Scottish cohort of 62,188 emergency medical admissions with a recorded 4AT, 1,476 of 37,525 admissions with a total score of zero (3.9%) had dementia recorded. The figure refers to the whole 4AT, not just its two cognitive items.
+In a Scottish cohort of 62,188 emergency medical admissions with a recorded 4AT, dementia was recorded in 4,109 of 12,912 admissions scoring 1–3 (32%) and in 1,476 of 37,525 admissions scoring zero (4%).
 
-These were admissions, some from the same person. Routine records can miss dementia. Ask about persistent decline in daily life even when the bedside tasks are performed well.
+Ask about persistent decline in daily life even when the bedside tasks are performed well.
 
 [Penfold et al., 2025, Tables 1–2](https://www.pure.ed.ac.uk/ws/portalfiles/portal/519997123/Using_scores_from_the_4AT_PENFOLD_DOA14052025_VOR_CC-BY.pdf)
 
 ### [US emergency department guidelines](https://amaclullich.github.io/4at-4ms-cms/#ed-guideline)
 
-Recommendation 4 of the Geriatric Emergency Department Guidelines 2.0 includes the 4AT among several options for assessing older ED patients for delirium. The recommendation is conditional; the panel rated the evidence as very low certainty.
+Recommendation 4 of the Geriatric Emergency Department Guidelines 2.0 includes the 4AT among the tools that may be used to rule delirium in or out in older ED patients. The guideline reports that the 4AT had the most emergency department research.
 
 [Lee et al., GED Guidelines 2.0](https://doi.org/10.1111/acem.70167)
 
@@ -145,8 +141,6 @@ Hospital teams have used the 4AT for different purposes: routine delirium screen
 ### [Johns Hopkins Bayview: emergency department](https://amaclullich.github.io/4at-4ms-cms/#bayview)
 
 Johns Hopkins Medicine reports that Bayview ED nurses use the 4AT to screen patients aged 65 or older. The team also introduced MIND-ED, a program of non-drug interventions for delirium risks.
-
-This is an institutional account of one emergency department.
 
 [Johns Hopkins Medicine, November 2026](https://www.hopkinsmedicine.org/news/articles/2026/11/improving-delirium-care-in-the-emergency-department)
 
@@ -188,7 +182,7 @@ Count the proportion of eligible admissions assessed, of positive screens review
 
 ### [If the unit already uses CAM](https://amaclullich.github.io/4at-4ms-cms/#existing-cam)
 
-CMS permits suitable validated tools. A unit with an established Confusion Assessment Method (CAM) pathway can review its completion rates and clinical response before deciding whether to change. A prospective study compared the 4AT with the standard CAM; its findings do not apply automatically to other CAM versions.
+CMS permits suitable validated tools. A unit with an established Confusion Assessment Method (CAM) pathway can review its completion rates and clinical response before deciding whether to change. In a randomized comparison of 785 acute medical patients, sensitivity was 76% for the 4AT and 40% for the standard CAM. Specificity was 94% and 100%, respectively.
 
 [CMS attestation guide, pp. 1, 4–6](https://qualitynet.cms.gov/files/68655e95ca63cd1df102d7c3?filename=AG_AgeFriendly.pdf) · [Shenkin et al., 2019](https://doi.org/10.1186/s12916-019-1367-9)
 

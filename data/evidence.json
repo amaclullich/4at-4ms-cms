@@ -3,6 +3,7 @@
   "heading": "The 4AT for the IHI 4Ms and CMS Domain 3",
   "audience": "US hospital teams",
   "date_checked": "2026-12-16",
+  "date_modified": "2026-12-24",
   "canonical_url": "https://amaclullich.github.io/4at-4ms-cms/",
   "repository_url": "https://github.com/amaclullich/4at-4ms-cms",
   "us_hospital_guide": {
@@ -21,7 +22,7 @@
       "id": "ihi-4ms",
       "nav": "IHI 4Ms",
       "heading": "IHI 4Ms: delirium screening under Mentation",
-      "intro": "In the Institute for Healthcare Improvement (IHI) Age-Friendly Health Systems framework, teams address four areas together: What Matters, Medication, Mentation and Mobility. Mentation includes delirium, dementia and depression. The 4AT is an option for detecting delirium; it does not assess depression.",
+      "intro": "In the Institute for Healthcare Improvement (IHI) Age-Friendly Health Systems framework, teams address four areas together: What Matters, Medication, Mentation and Mobility. Mentation includes delirium, dementia and depression. The 4AT is an option for detecting delirium. For depression, use a separate tool such as the five-item Geriatric Depression Scale.",
       "sources": [
         "ihi-overview",
         "ihi-tools",
@@ -43,7 +44,7 @@
         {
           "id": "ihi-worksheet",
           "label": "Where does the 4AT go on the IHI recognition worksheet?",
-          "claim": "On IHI’s July 2026 hospital worksheets, a team using the 4AT as its only delirium tool should select “Other” and write “4AT”. IHI lists the 4AT in its screening guide, but neither worksheet has a 4AT checkbox. IHI reviews an “Other”-only selection.",
+          "claim": "On IHI’s July 2026 hospital worksheets, a team using the 4AT as its only delirium tool should select “Other” and write “4AT”. IHI lists the 4AT in its screening guide and reviews entries when only “Other” is selected.",
           "qualification": "Check IHI’s current forms when applying. Even the worksheet titled “Hospital with CMS Measures” is for IHI recognition. Hospitals submit their federal attestation separately to CMS.",
           "sources": [
             "ihi-tools",
@@ -69,8 +70,8 @@
       "entries": [
         {
           "id": "cms-3a",
-          "label": "Does CMS require the 4AT for mentation screening?",
-          "claim": "CMS does not require the 4AT or any particular instrument. A hospital can use the 4AT to detect possible delirium and flag cognitive difficulty as part of mentation screening in Domain 3A. The same item also requires validated screening for mobility and malnutrition.",
+          "label": "Can a hospital use the 4AT for CMS mentation screening?",
+          "claim": "Yes. A hospital can use the 4AT to detect possible delirium and flag cognitive difficulty as part of mentation screening in Domain 3A. CMS leaves the choice of validated instrument to the hospital. The same item also requires validated screening for mobility and malnutrition.",
           "qualification": "CMS advises screening ideally on admission, before major procedures, and/or when clinical status changes significantly. Hospitals may choose suitable validated instruments beyond the examples in the CMS guide.",
           "sources": [
             "cms-rule",
@@ -94,7 +95,7 @@
         {
           "id": "cms-3c",
           "label": "Falls, pressure ulcers and readmissions",
-          "claim": "Track rates of falls, pressure ulcers and 30-day readmissions in older patients, and stratify the data as specified. Recording 4AT completion alone does not provide these outcomes.",
+          "claim": "Track rates of falls, pressure ulcers and 30-day readmissions in older patients, and stratify the data as specified.",
           "sources": [
             "cms-guide"
           ],
@@ -156,7 +157,6 @@
           "id": "score-zero",
           "label": "Delirium less likely",
           "claim": "A total 4AT score of zero makes delirium and severe cognitive impairment less likely. Reassess if symptoms fluctuate, staff notice a change or family describe a decline.",
-          "qualification": "A zero does not exclude delirium or dementia.",
           "sources": [
             "4at-form",
             "4at-guide",
@@ -202,7 +202,6 @@
           "id": "delirium-accuracy",
           "label": "Accuracy of the full 4AT for delirium",
           "claim": "For delirium detection with the full 4AT, Tieges and colleagues found pooled sensitivity of 88% (95% CI 80–93%) and specificity of 88% (95% CI 82–92%) across 17 studies and 3,702 observations.",
-          "qualification": "These estimates concern delirium in the settings studied. They do not measure dementia detection or the effect of screening on patient outcomes.",
           "sources": [
             "tieges"
           ],
@@ -230,9 +229,9 @@
         },
         {
           "id": "cognitive-items",
-          "label": "Can normal AMT4 and months backwards scores rule out dementia?",
-          "claim": "Normal results on the two 4AT cognitive items do not rule out dementia. The AMT4 asks age, date of birth, place and current year. Seven correct months backwards from December through June score zero on the attention item. In a prospective acute medical study, 15 of 47 patients who met its dementia definition (documented history or informant-rated decline) made no AMT4 errors; 12 of 47 passed months backwards.",
-          "qualification": "The study reported the items separately. It does not tell us how many passed both. A history of decline in daily life warrants attention even after two normal scores.",
+          "label": "How well do the AMT4 and months backwards detect possible dementia?",
+          "claim": "The AMT4 asks age, date of birth, place and current year. Seven correct months backwards from December through June score zero on the attention item. In a UK study of 392 acute medical patients, a score of 1 or 2 on the AMT4 had 68% sensitivity and 83% specificity for dementia. A score of 1 or 2 on months backwards had 74% sensitivity and 79% specificity. The study defined dementia as a documented history or informant-rated decline.",
+          "qualification": "A history of decline in daily life warrants attention even after two normal scores.",
           "sources": [
             "4at-guide",
             "nihr",
@@ -242,29 +241,32 @@
         },
         {
           "id": "recorded-dementia",
-          "label": "Recorded dementia in admissions with a total 4AT score of zero",
-          "claim": "In a Scottish cohort of 62,188 emergency medical admissions with a recorded 4AT, 1,476 of 37,525 admissions with a total score of zero (3.9%) had dementia recorded. The figure refers to the whole 4AT, not just its two cognitive items.",
-          "qualification": "These were admissions, some from the same person. Routine records can miss dementia. Ask about persistent decline in daily life even when the bedside tasks are performed well.",
+          "label": "Recorded dementia by total 4AT score",
+          "claim": "In a Scottish cohort of 62,188 emergency medical admissions with a recorded 4AT, dementia was recorded in 4,109 of 12,912 admissions scoring 1–3 (32%) and in 1,476 of 37,525 admissions scoring zero (4%).",
+          "qualification": "Ask about persistent decline in daily life even when the bedside tasks are performed well.",
           "sources": [
             "penfold"
           ],
           "statistics": {
             "instrument": "Full 4AT",
-            "threshold": "Total = 0",
+            "thresholds": "Total = 1–3; total = 0",
             "reference": "Routinely recorded dementia on admission or newly recorded at discharge",
             "unit": "Admissions",
             "scored_admissions": 62188,
+            "admissions_with_total_1_to_3": 12912,
+            "recorded_dementia_among_total_1_to_3": 4109,
+            "percentage_total_1_to_3": 31.8,
             "admissions_with_total_zero": 37525,
             "recorded_dementia_among_total_zero": 1476,
-            "percentage": 3.9,
-            "derivation": "Table 1: (1,327 + 149) / 37,525 × 100, rounded to one decimal place."
+            "percentage_total_zero": 3.9,
+            "derivation": "Table 1: (3,630 + 479) / 12,912 × 100 and (1,327 + 149) / 37,525 × 100, rounded to one decimal place."
           },
           "url": "https://amaclullich.github.io/4at-4ms-cms/#recorded-dementia"
         },
         {
           "id": "ed-guideline",
           "label": "US emergency department guidelines",
-          "claim": "Recommendation 4 of the Geriatric Emergency Department Guidelines 2.0 includes the 4AT among several options for assessing older ED patients for delirium. The recommendation is conditional; the panel rated the evidence as very low certainty.",
+          "claim": "Recommendation 4 of the Geriatric Emergency Department Guidelines 2.0 includes the 4AT among the tools that may be used to rule delirium in or out in older ED patients. The guideline reports that the 4AT had the most emergency department research.",
           "sources": [
             "ged"
           ],
@@ -288,7 +290,6 @@
           "id": "bayview",
           "label": "Johns Hopkins Bayview: emergency department",
           "claim": "Johns Hopkins Medicine reports that Bayview ED nurses use the 4AT to screen patients aged 65 or older. The team also introduced MIND-ED, a program of non-drug interventions for delirium risks.",
-          "qualification": "This is an institutional account of one emergency department.",
           "sources": [
             "hopkins"
           ],
@@ -381,7 +382,7 @@
         {
           "id": "existing-cam",
           "label": "If the unit already uses CAM",
-          "claim": "CMS permits suitable validated tools. A unit with an established Confusion Assessment Method (CAM) pathway can review its completion rates and clinical response before deciding whether to change. A prospective study compared the 4AT with the standard CAM; its findings do not apply automatically to other CAM versions.",
+          "claim": "CMS permits suitable validated tools. A unit with an established Confusion Assessment Method (CAM) pathway can review its completion rates and clinical response before deciding whether to change. In a randomized comparison of 785 acute medical patients, sensitivity was 76% for the 4AT and 40% for the standard CAM. Specificity was 94% and 100%, respectively.",
           "sources": [
             "cms-guide",
             "shenkin"
